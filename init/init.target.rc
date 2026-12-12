@@ -115,6 +115,9 @@ on boot
     chown system system /sys/kernel/oplus_display/min_fps
     chmod 0660 /sys/kernel/oplus_display/min_fps
 
+    chown system system /sys/kernel/oplus_display/test_te
+    chmod 0660 /sys/kernel/oplus_display/test_te
+
 on property:vendor.display.lcd_density=560
    setprop dalvik.vm.heapgrowthlimit 256m
 
